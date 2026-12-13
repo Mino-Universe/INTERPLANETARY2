@@ -1,15 +1,24 @@
 # INTERPLANETARY — The Digital Economic Civilization
 
-**Anonymous Project Whitepaper & Economic Blueprint**  
-Version 1.0 — Initial Concept  
-Status: Proposed; seeking development, technology, and strategic partners  
-Proposed principal currency: USDT
+<p align="center">
+  <img src="assets/interplanetary-promo.svg" alt="INTERPLANETARY promotional poster" width="100%">
+</p>
+
+**An open concept for a persistent multiplayer civilization.**  
+**Build worlds. Create economies. Shape the future.**
 
 A persistent multiplayer science-fiction universe in which players and companies could build businesses, provide services, manufacture products, trade resources, own eligible in-game property, and participate in an interconnected planetary economy.
 
-## Complete whitepaper
+**Project status:** Early-stage concept seeking thoughtful feedback and collaborators.  
+**Proposed principal currency:** USDT (subject to legal, regulatory, technical and economic review).
 
-The original 24-section concept is preserved and organized into eight shorter chapters:
+## Help shape the concept
+
+We welcome feedback from game developers, designers, economists, researchers and players. [Open the community feedback issue](https://github.com/malighi1994110-netizen/INTERPLANETARY2/issues/1) to share ideas, risks, prototype priorities or interest in contributing.
+
+## Complete concept
+
+The original 24-section concept is organized into eight chapters:
 
 1. [Executive Summary, Vision, and Universe](docs/01-vision-and-universe.md)
 2. [Corporate Participation and Player Work](docs/02-companies-and-player-economy.md)
@@ -20,11 +29,11 @@ The original 24-section concept is preserved and organized into eight shorter ch
 7. [Governance, Business Model, Roadmap, and Risks](docs/07-governance-roadmap-and-risks.md)
 8. [Partnerships, Long-Term Vision, Principles, and Invitation](docs/08-vision-principles-and-collaboration.md)
 
-## Important status clarification
+## Important status and risk clarification
 
-INTERPLANETARY is a proposed concept, not an operational game or financial platform. The features, jobs, payments, USDT withdrawals, business marketplace, property system, and corporate integrations described here are proposals requiring technical, commercial, legal, regulatory, and economic validation. No named company is represented as a partner or endorser. No income or investment return is guaranteed.
+INTERPLANETARY is a proposed concept, not an operational game or financial platform. There is currently no playable game, live token, payment or withdrawal system, verified marketplace, confirmed corporate partnership, or guaranteed income or investment return. Features such as USDT payments, player jobs, property ownership and corporate integrations are proposals requiring independent technical, commercial, legal, regulatory and economic validation. No named company is represented as a partner or endorser.
 
-**Project Author:** Anonymous  
-**Contact:** To be established through an anonymous project channel.
+**Project authorship:** Anonymous  
+**Contact:** Community discussion and feedback through GitHub Issues.
 
 *Beyond Gaming. Beyond Commerce. A New Digital Economic Civilization.*
