@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020817"/><stop offset=".55" stop-color="#082b56"/><stop offset="1" stop-color="#020617"/></linearGradient><radialGradient id="planet"><stop stop-color="#8be9ff"/><stop offset=".55" stop-color="#1476c9"/><stop offset="1" stop-color="#07152d"/></radialGradient><linearGradient id="gold"><stop stop-color="#fff3b0"/><stop offset="1" stop-color="#d89a35"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<g fill="#fff" opacity=".8"><circle cx="130" cy="90" r="2"/><circle cx="350" cy="220" r="2"/><circle cx="1420" cy="120" r="2"/><circle cx="1280" cy="350" r="2"/><circle cx="850" cy="80" r="2"/><circle cx="1050" cy="200" r="2"/><circle cx="90" cy="500" r="2"/></g>
+<circle cx="1240" cy="370" r="250" fill="url(#planet)" stroke="#5bd9ff" stroke-width="5"/><path d="M1000 380 Q1230 170 1490 390 Q1250 570 1000 380" fill="none" stroke="#8be9ff" stroke-width="22" opacity=".6"/>
+<path d="M0 620 Q420 460 780 620 T1600 600 V900 H0Z" fill="#071d3b"/><path d="M0 700 Q400 570 820 700 T1600 680" fill="none" stroke="#2ea9ff" stroke-width="4" opacity=".7"/>
+<g fill="#0c3158" stroke="#51caff" stroke-width="3"><path d="M170 690V510h65v180M250 690V440h90v250M360 690V540h70v150M470 690V390h100v300M590 690V500h75v190M700 690V460h95v230M840 690V550h80v140"/></g>
+<g fill="#6fe5ff" opacity=".8"><path d="M200 540h15v35h-15zM280 470h18v30h-18zM495 430h20v35h-20zM730 500h16v30h-16z"/></g>
+<text x="800" y="130" text-anchor="middle" fill="#f8fbff" font-family="Arial,sans-serif" font-size="94" font-weight="bold" letter-spacing="7">INTERPLANETARY</text>
+<text x="800" y="205" text-anchor="middle" fill="url(#gold)" font-family="Arial,sans-serif" font-size="34" font-weight="bold" letter-spacing="3">BUILD WORLDS. CREATE ECONOMIES. SHAPE THE FUTURE.</text>
+<rect x="130" y="755" width="1340" height="95" rx="18" fill="#04142b" stroke="#49caff" stroke-width="3"/>
+<text x="800" y="795" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="bold">AN OPEN CONCEPT FOR A PERSISTENT MULTIPLAYER CIVILIZATION</text>
+<text x="800" y="830" text-anchor="middle" fill="#ffd46a" font-family="Arial,sans-serif" font-size="22">EARLY-STAGE CONCEPT • NOT A LIVE GAME OR INVESTMENT OFFER</text>
+<text x="800" y="715" text-anchor="middle" fill="#eaf7ff" font-family="Arial,sans-serif" font-size="25">OWN PLANETS  •  TRADE &amp; COLLABORATE  •  GROW YOUR ECONOMY  •  PLAY TOGETHER</text>
+</svg>
