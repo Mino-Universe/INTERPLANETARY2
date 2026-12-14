@@ -14,7 +14,7 @@ A persistent multiplayer science-fiction universe in which players and companies
 
 ## Help shape the concept
 
-We welcome feedback from game developers, designers, economists, researchers and players. [Open the community feedback issue](https://github.com/malighi1994110-netizen/INTERPLANETARY2/issues/1) to share ideas, risks, prototype priorities or interest in contributing.
+We welcome feedback from game developers, designers, economists, researchers and players. [Open the community feedback issue](https://github.com/Mino-Universe/INTERPLANETARY2/issues/1) to share ideas, risks, prototype priorities or interest in contributing.
 
 ## Complete concept
 
@@ -28,6 +28,13 @@ The original 24-section concept is organized into eight chapters:
 6. [Corporate Revenue and Artificial Intelligence](docs/06-corporate-revenue-and-ai.md)
 7. [Governance, Business Model, Roadmap, and Risks](docs/07-governance-roadmap-and-risks.md)
 8. [Partnerships, Long-Term Vision, Principles, and Invitation](docs/08-vision-principles-and-collaboration.md)
+9. [World Systems and Player Journeys](docs/09-world-systems-and-player-journeys.md)
+10. [Player Enterprises, Professions, and Trade](docs/10-player-enterprises-and-trade.md)
+11. [Technical Feasibility, Security, and Player Protection](docs/11-technology-security-and-responsibility.md)
+
+## New concept illustrations
+
+The website now includes original SVG concept artwork for a planetary frontier, an industrial city, and an interplanetary trade network. These are illustrative design concepts, not screenshots or evidence of a playable build.
 
 ## Important status and risk clarification
 
